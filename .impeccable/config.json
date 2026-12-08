@@ -16,6 +16,18 @@
         "files": ["src/cards/post.astro"],
         "createdAt": "2026-09-09T20:45:54.637Z",
         "reason": "Scrim overlays and text-shadow for compositing legible text over arbitrary hero photos; not site palette"
+      },
+      {
+        "rule": "design-system-color",
+        "value": "#faf4ed",
+        "createdAt": "2026-12-08T22:04:23.562Z",
+        "reason": "User confirmed #faf4ed is intentional (Rosé Pine Dawn base, matches Expressive Code theme)"
+      },
+      {
+        "rule": "design-system-color",
+        "value": "#232136",
+        "createdAt": "2026-12-08T22:04:23.869Z",
+        "reason": "User confirmed #232136 is intentional (Rosé Pine Moon base, matches Expressive Code theme)"
       }
     ]
   }

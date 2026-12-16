@@ -3,8 +3,15 @@ const HARDCOVER_API = 'https://api.hardcover.app/v1/graphql';
 const query = `
   query GetCurrentlyReading {
     me {
-      user_books(where: {status_id: {_eq: 2}}) {
-        user_book_reads {
+      user_books(
+        where: {status_id: {_eq: 2}}
+        order_by: [{updated_at: desc_nulls_last}, {id: desc}]
+        limit: 1
+      ) {
+        user_book_reads(
+          order_by: [{started_at: desc_nulls_last}, {id: desc}]
+          limit: 1
+        ) {
           progress_pages
         }
         book {

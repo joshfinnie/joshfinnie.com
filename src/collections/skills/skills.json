@@ -21,6 +21,10 @@
       "description": "A thorough review of a branch the way a principal engineer would do it: line by line through the diff, then out into everything the diff touches, like callers, frontends reading a renamed field, queries using a dropped column, and migrations that re-run on deploy. On the default branch it reviews the whole codebase instead."
     },
     {
+      "name": "team-review",
+      "description": "Five reviewers look at the same PR or branch in parallel, each through one lens: correctness and security, readability, fit to purpose, performance, and tests. It checks their serious findings against the code, drops the ones that don't hold up, and merges the rest into one short report that says whether to merge."
+    },
+    {
       "name": "og-image",
       "description": "Builds the card that shows up when someone pastes your link into Slack or Bluesky, generated from code with your site's real colors and fonts and a mock of what the product actually does. Wires up the meta tags for Next.js, Astro, or any static site, then renders the image and checks it with a bundled script."
     },

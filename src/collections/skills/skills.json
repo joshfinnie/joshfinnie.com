@@ -2,7 +2,7 @@
   "skills": [
     {
       "name": "humanize",
-      "description": "Strips AI writing patterns from prose: mechanical transitions, buzzwords, hedging, hype words, forced structure, and flat sentence rhythm, which it measures with a bundled script. Use it while drafting, or point it at text you already have for an audit or a rewrite."
+      "description": "Strips AI writing patterns from prose: mechanical transitions, buzzwords, hedging, hype words, forced structure, and flat rhythm. A bundled script measures that rhythm within each paragraph and, for longer pieces, across the whole document. Use it while drafting, or point it at text you already have for an audit or a rewrite."
     },
     {
       "name": "skill-writing",
